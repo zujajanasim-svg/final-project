@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pizza Planet</title>
+
+    <link rel="stylesheet" href="pizza planet.css">
+
+</head>
+
+<body>
+
+    <!--================ NAVBAR ================-->
+<ul>
+
+    <li><a href="#home">Home</a></li>
+
+    <li><a href="#about">About</a></li>
+
+    <li><a href="#menu">Menu</a></li>
+
+    <li><a href="#build">Build Pizza</a></li>
+
+    <li><a href="#contact">Contact</a></li>
+
+    <li class="cart">
+        🛒 <span id="cart-count">0</span>
+    </li>
+
+</ul>
+
+
+
+    <!--================ HERO SECTION ================-->
+
+    <!--================ HERO SECTION ================-->
+
+<section id="home" class="hero">
+
+    <div class="hero-text">
+
+        <h1>Out of This World Pizza Experience</h1>
+
+        <p>
+            Welcome to Pizza Planet! Discover delicious handcrafted pizzas served with a futuristic space theme. Enjoy amazing flavors, exciting offers, and an unforgettable dining experience.
+        </p>
+
+        <div class="hero-buttons">
+            <button class="order-btn">Order Now</button>
+            <button class="menu-btn">View Menu</button>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <!-- Add hero pizza image here later -->
+        <img src="hero pizza.png.jpg" alt="Hero Pizza">
+
+    </div>
+
+</section>
+
+    <!--================ ABOUT ================-->
+
+    <!--================ ABOUT =================-->
+
+<!--================ ABOUT =================-->
+
+<section id="about" class="about">
+
+    <h2>About Pizza Planet</h2>
+
+    <div class="about-container">
+
+        <div class="about-image">
+
+            <img src="logo.png.jpg" alt="Pizza Planet">
+
+        </div>
+
+        <div class="about-text">
+
+            <h3>Where Every Slice is an Adventure!</h3>
+
+            <p>
+                Pizza Planet is a futuristic space-themed pizza restaurant that combines delicious handcrafted pizzas with an exciting cosmic experience. Inspired by galaxies and planets, we serve fresh ingredients, premium quality, and unforgettable flavors.
+            </p>
+
+            <div class="about-features">
+
+                <div class="feature">
+                    🚀 Fast Delivery
+                </div>
+
+                <div class="feature">
+                    🍕 Fresh Ingredients
+                </div>
+
+                <div class="feature">
+                    ⭐ Premium Quality
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!--================ MENU ================-->
+
+   <!--================ MENU =================-->
+
+<section id="menu">
+
+    <h2>Our Popular Pizzas</h2>
+
+    <div class="menu-container">
+
+        <div class="card">
+
+            <img src="margherita.jpg.jpg" alt="Margherita">
+
+            <h3>Margherita</h3>
+
+            <p>Classic mozzarella cheese with fresh basil.</p>
+
+            <span>Rs.799</span>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="pepperoni pizza.jpg.jpg" alt="Pepperoni">
+
+            <h3>Pepperoni</h3>
+
+            <p>Loaded with spicy pepperoni and cheese.</p>
+
+            <span>Rs.999</span>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="bbq chicken pizza.jpg.jpg" alt="BBQ">
+
+            <h3>BBQ Chicken</h3>
+
+            <p>Grilled chicken with smoky BBQ sauce.</p>
+
+            <span>Rs.1099</span>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="veg pizza.jpg.jpg" alt="Veggie">
+
+            <h3>Veggie Delight</h3>
+
+            <p>Fresh vegetables with mozzarella cheese.</p>
+
+            <span>Rs.899</span>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+    </div>
+
+</section>
+    <!--================ BUILD PIZZA ================-->
+
+    <!--================ BUILD YOUR OWN PIZZA =================-->
+
+<section id="build" class="build">
+
+    <h2>Build Your Own Pizza</h2>
+
+    <div class="builder">
+
+        <label>Choose Size</label>
+
+        <select id="size">
+
+            <option value="799">Small - Rs.799</option>
+            <option value="999">Medium - Rs.999</option>
+            <option value="1199">Large - Rs.1199</option>
+
+        </select>
+
+        <label>Choose Crust</label>
+
+        <select id="crust">
+
+            <option>Thin Crust</option>
+            <option>Cheese Burst</option>
+            <option>Stuffed Crust</option>
+
+        </select>
+
+        <label>Extra Toppings</label>
+
+        <div class="toppings">
+
+            <label><input type="checkbox" value="100"> Mushrooms (+100)</label>
+
+            <label><input type="checkbox" value="150"> Olives (+150)</label>
+
+            <label><input type="checkbox" value="200"> Extra Cheese (+200)</label>
+
+        </div>
+
+        <h3>Total Price:
+            <span id="price">799</span>
+        </h3>
+
+        <button id="buildBtn">Add Custom Pizza</button>
+
+    </div>
+
+</section>
+    <!--================ CONTACT ================-->
+
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <form>
+
+            <input type="text" placeholder="Your Name">
+
+            <input type="email" placeholder="Your Email">
+
+            <textarea placeholder="Message"></textarea>
+
+            <button>Send</button>
+
+        </form>
+
+    </section>
+
+
+
+    <!--================ FOOTER ================-->
+
+    <footer>
+
+        <p>
+
+            © 2026 Pizza Planet | Designed by Zujaja Nasim
+
+        </p>
+
+    </footer>
+
+
+
+    <script src="pizza planet.js"></script>
+
+</body>
+
+</html>
